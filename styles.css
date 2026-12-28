@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FDF7F2;
+    font-family: Arial, sans-serif;
+    color: #3E4639;
+}
+
+#landingpage {
+    height: 100vh;
+    padding: 60px 10%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+}
+
+/* Main heading */
+#title {
+    font-size: 48px;
+    color: #536447;
+    margin-bottom: 15px;
+}
+
+#tagline {
+    font-size: 22px;
+    color: #6F8064;
+    margin-bottom: 20px;
+}
+
+#paragraph {
+    max-width: 750px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555B4E;
+    margin-bottom: 40px;
+}
+
+/* Cards section */
+#cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+#Support, #Connect, #empower {
+    background-color: #D7E2CC;
+    width: 220px;
+    min-height: 150px;
+    padding: 30px 20px;
+    border-radius: 20px;
+    color: #3E4639;
+    font-size: 15px;
+    line-height: 1.6;
+    transition: 0.3s;
+}
+
+#Support:hover, #Connect:hover, #empower:hover {
+    transform: translateY(-5px);
+    background-color: #C9D7BC;
+}
+
+#cards h4 {
+    font-size: 21px;
+    color: #536447;
+    margin-bottom: 12px;
+}
+
+/* Get Started button */
+#getstarted {
+    background-color: #B9785B;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-size: 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#getstarted:hover {
+    background-color: #965C43;
+}
+
+/* Login section */
+#login {
+    margin-top: 25px;
+    font-size: 15px;
+    color: #555B4E;
+}
+
+#login a {
+    color: #B9785B;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#login a:hover {
+    text-decoration: underline;
+}

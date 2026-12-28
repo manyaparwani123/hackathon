@@ -1,0 +1,876 @@
+
+/* ==============================
+   APNAKHAYAAL COLOUR PALETTE
+================================= */
+
+:root {
+
+    --warm-cream: #FDF7F2;
+    --light-sage: #EAF2E9;
+    --sage-green: #536447;
+    --soft-sage: #D7E2CC;
+    --dark-olive: #3E4639;
+    --forest-green: #286B50;
+    --terracotta: #B9785B;
+    --soft-peach: #FCEBDD;
+    --white: #FFFFFF;
+    --text-grey: #686D63;
+
+}
+
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    font-family: 'Nunito Sans', sans-serif;
+
+    background-color: var(--warm-cream);
+
+    color: var(--dark-olive);
+
+    min-height: 100vh;
+
+}
+
+
+/* ==============================
+   NAVBAR
+================================= */
+
+.navbar {
+
+    height: 70px;
+
+    background-color: var(--white);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 5%;
+
+    border-bottom: 1px solid var(--soft-sage);
+
+}
+
+
+.logo-section {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+/* FONT AWESOME LOGO ICON */
+
+#icon {
+
+    color: var(--forest-green);
+
+    font-size: 28px;
+
+    margin-right: 5px;
+
+}
+
+
+.logo-text h2 {
+
+    font-size: 20px;
+
+    color: var(--dark-olive);
+
+    font-weight: 800;
+
+}
+
+
+.logo-text p {
+
+    font-size: 11px;
+
+    color: var(--text-grey);
+
+}
+
+
+.back-home {
+
+    text-decoration: none;
+
+    color: var(--forest-green);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+
+.back-home:hover {
+
+    color: var(--terracotta);
+
+}
+
+
+
+/* ==============================
+   MAIN LAYOUT
+================================= */
+
+.main-container {
+
+    min-height: calc(100vh - 70px);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 35px;
+
+    padding: 45px 5%;
+
+}
+
+
+
+/* ==============================
+   LEFT WELCOME SECTION
+================================= */
+
+.welcome-section {
+
+    width: 40%;
+
+    max-width: 410px;
+
+    background-color: var(--light-sage);
+
+    border: 1px solid var(--soft-sage);
+
+    border-radius: 22px;
+
+    padding: 30px;
+
+}
+
+
+.illustration-box {
+
+    width: 100%;
+
+    height: 220px;
+
+    overflow: hidden;
+
+    border-radius: 14px;
+
+    margin-bottom: 20px;
+
+    background-color: var(--soft-sage);
+
+}
+
+
+.illustration-box img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.welcome-section h1 {
+
+    font-size: 25px;
+
+    color: var(--dark-olive);
+
+    margin-bottom: 10px;
+
+    line-height: 1.3;
+
+}
+
+
+.welcome-description {
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    color: var(--text-grey);
+
+    margin-bottom: 22px;
+
+}
+
+
+.privacy-note {
+
+    background-color: var(--white);
+
+    border: 1px solid var(--soft-sage);
+
+    border-radius: 12px;
+
+    padding: 14px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+}
+
+
+.shield-icon {
+
+    color: var(--forest-green);
+
+    font-size: 22px;
+
+}
+
+
+.privacy-note p {
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    color: var(--text-grey);
+
+}
+
+
+
+/* ==============================
+   RIGHT FORM SECTION
+================================= */
+
+.form-section {
+
+    width: 60%;
+
+    max-width: 620px;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--soft-sage);
+
+    border-radius: 22px;
+
+    padding: 30px;
+
+    box-shadow: 0 8px 30px rgba(62, 70, 57, 0.05);
+
+}
+
+
+/* TABS */
+
+.form-tabs {
+
+    display: flex;
+
+    background-color: var(--light-sage);
+
+    border: 1px solid var(--soft-sage);
+
+    border-radius: 12px;
+
+    padding: 4px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.tab {
+
+    flex: 1;
+
+    border: none;
+
+    background: transparent;
+
+    padding: 12px 8px;
+
+    border-radius: 9px;
+
+    color: var(--dark-olive);
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.tab.active {
+
+    background-color: var(--forest-green);
+
+    color: var(--white);
+
+}
+
+
+
+/* INPUT GRID */
+
+.form-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px 15px;
+
+}
+
+
+.input-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+}
+
+
+.input-group label {
+
+    font-size: 13px;
+
+    color: var(--dark-olive);
+
+    font-weight: 700;
+
+}
+
+
+.input-group input,
+
+.input-group select {
+
+    width: 100%;
+
+    height: 43px;
+
+    border: 1px solid #DADDD5;
+
+    border-radius: 10px;
+
+    padding: 0 13px;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    color: var(--dark-olive);
+
+    background-color: var(--white);
+
+    outline: none;
+
+    transition: 0.2s;
+
+}
+
+
+.input-group input:focus,
+
+.input-group select:focus {
+
+    border-color: var(--forest-green);
+
+    box-shadow: 0 0 0 3px rgba(40, 107, 80, 0.10);
+
+}
+
+
+.input-group input::placeholder {
+
+    color: #999E94;
+
+}
+
+
+
+/* ==============================
+   ROLE SELECTION
+================================= */
+
+.role-section {
+
+    margin-top: 22px;
+
+}
+
+
+.section-label {
+
+    display: block;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+
+}
+
+
+.role-options {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+
+}
+
+
+.role-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 13px;
+
+    border: 1px solid #DADDD5;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+
+.role-card:hover {
+
+    border-color: var(--sage-green);
+
+    background-color: var(--light-sage);
+
+}
+
+
+.role-card.selected {
+
+    border: 1.5px solid var(--forest-green);
+
+    background-color: var(--light-sage);
+
+}
+
+
+.role-card input {
+
+    accent-color: var(--forest-green);
+
+    width: 15px;
+
+    height: 15px;
+
+    cursor: pointer;
+
+}
+
+
+.role-card h3 {
+
+    font-size: 14px;
+
+    color: var(--dark-olive);
+
+}
+
+
+.role-card p {
+
+    font-size: 11px;
+
+    color: var(--text-grey);
+
+    margin-top: 3px;
+
+}
+
+
+
+/* LANGUAGE AND CAREGIVER */
+
+.bottom-grid {
+
+    margin-top: 22px;
+
+}
+
+
+
+/* ==============================
+   CONSENT BOX
+================================= */
+
+.consent-box {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    background-color: var(--light-sage);
+
+    border: 1px solid var(--soft-sage);
+
+    border-radius: 12px;
+
+    padding: 13px;
+
+    margin-top: 22px;
+
+}
+
+
+.consent-box input {
+
+    accent-color: var(--forest-green);
+
+    margin-top: 4px;
+
+    width: 15px;
+
+    height: 15px;
+
+    flex-shrink: 0;
+
+}
+
+
+.consent-box label {
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    color: var(--text-grey);
+
+    cursor: pointer;
+
+}
+
+
+
+/* ==============================
+   FORM FOOTER
+================================= */
+
+.form-footer {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 22px;
+
+}
+
+
+.forgot-password {
+
+    color: var(--forest-green);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+}
+
+
+.forgot-password:hover {
+
+    color: var(--terracotta);
+
+}
+
+
+.submit-btn {
+
+    background-color: var(--forest-green);
+
+    color: var(--white);
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 13px 23px;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.submit-btn span {
+
+    margin-left: 8px;
+
+    font-size: 17px;
+
+}
+
+
+.submit-btn:hover {
+
+    background-color: var(--sage-green);
+
+    transform: translateY(-2px);
+
+}
+
+
+
+/* ==============================
+   LOGIN FORM
+================================= */
+
+.login-password {
+
+    margin-top: 20px;
+
+}
+
+
+.login-options {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 20px;
+
+    font-size: 12px;
+
+}
+
+
+.login-options label {
+
+    display: flex;
+
+    gap: 7px;
+
+    align-items: center;
+
+    color: var(--text-grey);
+
+}
+
+
+.login-options input {
+
+    accent-color: var(--forest-green);
+
+}
+
+
+.login-options a {
+
+    color: var(--forest-green);
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+}
+
+
+.login-btn {
+
+    width: 100%;
+
+    margin-top: 25px;
+
+}
+
+
+.hidden {
+
+    display: none;
+
+}
+
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .main-container {
+
+        gap: 20px;
+
+        padding: 35px 3%;
+
+    }
+
+    .welcome-section {
+
+        width: 38%;
+
+        padding: 20px;
+
+    }
+
+    .form-section {
+
+        width: 62%;
+
+        padding: 22px;
+
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .navbar {
+
+        padding: 0 20px;
+
+    }
+
+    .main-container {
+
+        flex-direction: column;
+
+        padding: 25px 16px;
+
+    }
+
+    .welcome-section,
+
+    .form-section {
+
+        width: 100%;
+
+        max-width: 500px;
+
+    }
+
+    .welcome-section {
+
+        order: 1;
+
+    }
+
+    .form-section {
+
+        order: 2;
+
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .form-grid,
+
+    .role-options {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .form-section {
+
+        padding: 18px;
+
+    }
+
+    .welcome-section {
+
+        padding: 20px;
+
+    }
+
+    .form-footer {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 18px;
+
+    }
+
+    .submit-btn {
+
+        width: 100%;
+
+    }
+
+    .back-home {
+
+        font-size: 12px;
+
+    }
+
+}

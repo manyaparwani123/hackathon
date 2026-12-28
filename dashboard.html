@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ApnaKhayaal | Patient Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="dashboard.js" defer></script>
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo-section">
+            <i class="fa-solid fa-heart-pulse fa-2x" id="icon"></i>
+
+            <div class="logo-text">
+                <h2>ApnaKhayaal</h2>
+                <p>Patient Portal</p>
+            </div>
+        </div>
+
+        <nav class="navigation">
+
+            <a href="dashboard.html" class="nav-item active">
+                <i class="fa-solid fa-table-cells-large"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="health.html" class="nav-item">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Health Summary</span>
+            </a>
+
+            <a href="reports.html" class="nav-item">
+                <i class="fa-regular fa-file-lines"></i>
+                <span>My Reports</span>
+            </a>
+
+            <a href="medicines.html" class="nav-item">
+                <i class="fa-solid fa-pills"></i>
+                <span>Medicine Schedule</span>
+            </a>
+
+            <a href="family.html" class="nav-item">
+                <i class="fa-solid fa-user-group"></i>
+                <span>Family & Friends</span>
+            </a>
+
+            <a href="profile.html" class="nav-item">
+                <i class="fa-solid fa-gear"></i>
+                <span>Profile & Settings</span>
+            </a>
+
+        </nav>
+
+        <div class="logout-section">
+            <a href="index.html" class="nav-item" id="logoutLink">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <!-- HEADER -->
+
+        <header class="top-header">
+
+            <div class="welcome-text">
+                <h1 id="welcomeHeading">Good Morning! Welcome to ApnaKhayaal.</h1>
+
+                <p id="current-date">
+                    Everything looks calm and on track today.
+                </p>
+            </div>
+
+            <div class="header-right">
+
+                <button class="notification-btn"
+                        aria-label="Notifications"
+                        id="notificationBtn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="profile-mini">
+
+                    <div class="profile-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div>
+                        <h4 id="profileName">Patient</h4>
+                        <p id="profileRole">Patient Portal</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- CHAT BAR -->
+
+        <section class="chat-section">
+
+            <div class="chat-input">
+                <i class="fa-regular fa-message"></i>
+
+                <input type="text"
+                       id="chatQuestion"
+                       placeholder="Ask ApnaKhayaal anything about your health information...">
+            </div>
+
+            <button class="ask-btn" id="askBtn">
+                Ask
+                <i class="fa-regular fa-paper-plane"></i>
+            </button>
+
+        </section>
+
+        <p id="chatAnswer" class="chat-answer"></p>
+
+
+        <!-- MISSED MEDICINE ALERT -->
+
+        <section class="missed-alert">
+
+            <div class="alert-symbol">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+
+            <div class="alert-content">
+
+                <h3>Missed Medicine Reminder</h3>
+
+                <p>
+                    Vitamin D3 1000 IU (scheduled yesterday at 01:30 PM)
+                    was marked missed. Arjun Sharma was notified.
+                </p>
+
+                <button id="reviewScheduleBtn">
+                    Review Schedule
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUICK ACCESS -->
+
+        <section class="quick-access">
+
+            <h2>Quick Access</h2>
+
+            <div class="quick-grid">
+
+                <a href="upload.html" class="quick-card">
+
+                    <div class="quick-icon green-icon">
+                        <i class="fa-solid fa-file-arrow-up"></i>
+                    </div>
+
+                    <h3>Upload Medical Report</h3>
+
+                    <p>Add a PDF or photo to get simple explanations.</p>
+
+                </a>
+
+
+                <a href="health.html" class="quick-card">
+
+                    <div class="quick-icon mint-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+
+                    <h3>View Health Summary</h3>
+
+                    <p>Track glucose, haemoglobin, and report trends.</p>
+
+                </a>
+
+
+                <a href="medicines.html" class="quick-card">
+
+                    <div class="quick-icon peach-icon">
+                        <i class="fa-solid fa-prescription-bottle-medical"></i>
+                    </div>
+
+                    <h3>Medicine Schedule</h3>
+
+                    <p>3 doses today · 1 taken, 2 upcoming.</p>
+
+                </a>
+
+
+                <a href="family.html" class="quick-card">
+
+                    <div class="quick-icon green-icon">
+                        <i class="fa-solid fa-user-group"></i>
+                    </div>
+
+                    <h3>Family Contacts</h3>
+
+                    <p>Call Arjun, Priya, or Dr. Meera Kulkarni.</p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- HEALTH OVERVIEW -->
+
+        <section class="health-overview">
+
+            <div class="health-card">
+                <div>
+                    <p>Latest Haemoglobin</p>
+                    <h2>12.6 <span>g/dL</span></h2>
+                </div>
+
+                <span class="status normal">Normal</span>
+            </div>
+
+
+            <div class="health-card">
+                <div>
+                    <p>Fasting Blood Glucose</p>
+                    <h2>132 <span>mg/dL</span></h2>
+                </div>
+
+                <span class="status review">Needs Review</span>
+            </div>
+
+
+            <div class="health-card">
+                <div>
+                    <p>Reports Uploaded</p>
+                    <h2>6 <span>Verified</span></h2>
+                </div>
+
+                <span class="status normal">Up to Date</span>
+            </div>
+
+        </section>
+
+
+        <!-- LOWER DASHBOARD -->
+
+        <section class="dashboard-bottom">
+
+            <!-- MEDICINES -->
+
+            <div class="medicine-panel">
+
+                <div class="section-heading">
+                    <h2>Today's Medicine Reminder</h2>
+                    <a href="medicines.html">View All</a>
+                </div>
+
+
+                <div class="today-medicine">
+
+                    <span class="upcoming-label">
+                        <i class="fa-regular fa-clock"></i>
+                        Upcoming · 01:30 PM
+                    </span>
+
+                    <h3>Calcium Carbonate 500 mg</h3>
+
+                    <p>1 tablet after lunch with water</p>
+
+                    <div class="medicine-actions">
+
+                        <button class="taken-btn" id="takenBtn">
+                            Taken
+                        </button>
+
+                        <button class="snooze-btn" id="snoozeBtn">
+                            Snooze 15m
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <h3 class="upcoming-heading">
+                    Upcoming Medicine Schedule
+                </h3>
+
+
+                <div class="schedule-item">
+
+                    <div class="schedule-icon">
+                        <i class="fa-regular fa-circle-check"></i>
+                    </div>
+
+                    <div class="schedule-details">
+                        <h4>Metformin 500 mg</h4>
+                        <p>Morning · 08:00 AM</p>
+                    </div>
+
+                    <span class="status normal">Taken</span>
+
+                </div>
+
+
+                <div class="schedule-item">
+
+                    <div class="schedule-icon moon">
+                        <i class="fa-regular fa-moon"></i>
+                    </div>
+
+                    <div class="schedule-details">
+                        <h4>Atorvastatin 10 mg</h4>
+                        <p>Night · 09:00 PM</p>
+                    </div>
+
+                    <span class="status scheduled">Scheduled</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT PANELS -->
+
+            <div class="right-panels">
+
+                <div class="recent-reports">
+
+                    <div class="section-heading">
+                        <h2>Recent Medical Reports</h2>
+                        <a href="reports.html">Open</a>
+                    </div>
+
+
+                    <a href="reports.html" class="report-item">
+
+                        <div>
+                            <h4>CBC & Fasting Sugar</h4>
+                            <p>24 Dec 2026 · Metropolis Lab</p>
+                        </div>
+
+                        <span class="status review">1 Flag</span>
+
+                    </a>
+
+
+                    <a href="reports.html" class="report-item">
+
+                        <div>
+                            <h4>Lipid & Kidney Panel</h4>
+                            <p>12 Oct 2026 · Apollo Diagnostics</p>
+                        </div>
+
+                        <span class="status normal">Normal</span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="activity-panel">
+
+                    <h2>Recent Activity</h2>
+
+                    <div class="activity-item">
+                        <i class="fa-regular fa-circle-check"></i>
+                        <p>Took Metformin 500 mg at 08:05 AM today.</p>
+                    </div>
+
+                    <div class="activity-item">
+                        <i class="fa-solid fa-share-nodes"></i>
+                        <p>Shared 24 Dec Blood Report summary with Arjun Sharma.</p>
+                    </div>
+
+                    <div class="activity-item">
+                        <i class="fa-solid fa-file-circle-check"></i>
+                        <p>Verified CBC & Fasting Sugar details.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="dashboard-footer">
+            <i class="fa-solid fa-shield-heart"></i>
+            ApnaKhayaal · Your health information is private and secure.
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

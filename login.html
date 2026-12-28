@@ -1,0 +1,587 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ApnaKhayaal | Login & Registration</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo-section">
+
+            <i class="fa-solid fa-heart-pulse fa-2x" id="icon"></i>
+
+            <div class="logo-text">
+                <h2>ApnaKhayaal</h2>
+                <p>Apno Ki Sehat, Apno Ka Khayaal</p>
+            </div>
+
+        </div>
+
+        <a href="landing.html" class="back-home">
+            ← Back to Home
+        </a>
+
+    </header>
+
+
+    <!-- MAIN CONTAINER -->
+
+    <main class="main-container">
+
+        <!-- LEFT WELCOME SECTION -->
+
+        <section class="welcome-section">
+
+            <div class="illustration-box">
+
+                <img src="login.png"
+                     alt="Elderly person with family caregiver">
+
+            </div>
+
+            <h1>Care That Feels Like Family</h1>
+
+            <p class="welcome-description">
+                Whether you are managing your own health or
+                supporting a parent, ApnaKhayaal keeps medical
+                reports simple and medicine schedules reliable.
+            </p>
+
+            <div class="privacy-note">
+
+                <span class="shield-icon">
+                    <i class="fa-solid fa-shield-heart"></i>
+                </span>
+
+                <p>
+                    Your health information is important.
+                    Caregiver linking requires patient consent.
+                    You stay in control of what you share.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT FORM SECTION -->
+
+        <section class="form-section">
+
+            <!-- LOGIN / SIGNUP TABS -->
+
+            <div class="form-tabs">
+
+                <button type="button" class="tab active"
+                        id="signupTab"
+                        onclick="showSignup()">
+                    Create Account (Sign Up)
+                </button>
+
+                <button type="button" class="tab"
+                        id="loginTab"
+                        onclick="showLogin()">
+                    Login
+                </button>
+
+            </div>
+
+
+            <!-- SIGNUP FORM -->
+
+            <form id="signupForm">
+
+                <div class="form-grid">
+
+                    <!-- FULL NAME -->
+
+                    <div class="input-group">
+
+                        <label for="fullname">Full Name</label>
+
+                        <input type="text"
+                               id="fullname"
+                               placeholder="Enter your full name"
+                               required>
+
+                    </div>
+
+
+                    <!-- AGE -->
+
+                    <div class="input-group">
+
+                        <label for="age">Age</label>
+
+                        <input type="number"
+                               id="age"
+                               placeholder="Enter your age"
+                               min="1"
+                               max="120"
+                               required>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="input-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input type="email"
+                               id="email"
+                               placeholder="Enter your email address"
+                               required>
+
+                    </div>
+
+
+                    <!-- MOBILE -->
+
+                    <div class="input-group">
+
+                        <label for="mobile">Mobile Number</label>
+
+                        <input type="tel"
+                               id="mobile"
+                               placeholder="Enter your mobile number">
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="input-group">
+
+                        <label for="password">Password</label>
+
+                        <input type="password"
+                               id="password"
+                               placeholder="Create password"
+                               required>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ROLE SELECTION -->
+
+                <div class="role-section">
+
+                    <label class="section-label">
+                        I am registering as
+                    </label>
+
+                    <div class="role-options">
+
+                        <label class="role-card selected">
+
+                            <input type="radio"
+                                   name="role"
+                                   value="patient"
+                                   checked
+                                   onchange="selectRole(this)">
+
+                            <span class="radio-circle"></span>
+
+                            <div>
+                                <h3>Patient</h3>
+                                <p>Manage my reports & medicines</p>
+                            </div>
+
+                        </label>
+
+
+                        <label class="role-card">
+
+                            <input type="radio"
+                                   name="role"
+                                   value="caregiver"
+                                   onchange="selectRole(this)">
+
+                            <span class="radio-circle"></span>
+
+                            <div>
+                                <h3>Caregiver</h3>
+                                <p>Support a parent or loved one</p>
+                            </div>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LANGUAGE AND CAREGIVER -->
+
+                <div class="form-grid bottom-grid">
+
+                    <div class="input-group">
+
+                        <label for="language">Preferred Language</label>
+
+                        <select id="language" required>
+
+                            <option value="English">English</option>
+                            <option value="Hindi">Hindi</option>
+                            <option value="Marathi">Marathi</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="caregiver">
+                            Link Family Caregiver (Optional)
+                        </label>
+
+                        <input type="text"
+                               id="caregiver"
+                               placeholder="Name or mobile number">
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONSENT -->
+
+                <div class="consent-box">
+
+                    <input type="checkbox" id="consent">
+
+                    <label for="consent">
+                        I give consent for my linked caregiver to view
+                        my shared health summaries and receive
+                        missed-medicine notifications. I can change
+                        this anytime in Settings.
+                    </label>
+
+                </div>
+
+
+                <!-- FORM FOOTER -->
+
+                <div class="form-footer">
+
+                    <a href="#" class="forgot-password">
+                        Forgot Password?
+                    </a>
+
+                    <button type="submit" class="submit-btn">
+                        Create Account <span>→</span>
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- LOGIN FORM -->
+
+            <form id="loginForm" class="hidden">
+
+                <div class="input-group">
+
+                    <label for="loginEmail">
+                        Email or Mobile Number
+                    </label>
+
+                    <input type="text"
+                           id="loginEmail"
+                           placeholder="Enter your email"
+                           required>
+
+                </div>
+
+
+                <div class="input-group login-password">
+
+                    <label for="loginPassword">Password</label>
+
+                    <input type="password"
+                           id="loginPassword"
+                           placeholder="Enter your password"
+                           required>
+
+                </div>
+
+
+                <div class="login-options">
+
+                    <label>
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+
+                    <a href="#">Forgot Password?</a>
+
+                </div>
+
+
+                <button type="submit" class="submit-btn login-btn">
+                    Login <span>→</span>
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const signupForm = document.getElementById("signupForm");
+        const loginForm = document.getElementById("loginForm");
+
+        const signupTab = document.getElementById("signupTab");
+        const loginTab = document.getElementById("loginTab");
+
+
+        // SHOW SIGNUP FORM
+
+        function showSignup() {
+
+            signupForm.classList.remove("hidden");
+            loginForm.classList.add("hidden");
+
+            signupTab.classList.add("active");
+            loginTab.classList.remove("active");
+
+        }
+
+
+        // SHOW LOGIN FORM
+
+        function showLogin() {
+
+            loginForm.classList.remove("hidden");
+            signupForm.classList.add("hidden");
+
+            loginTab.classList.add("active");
+            signupTab.classList.remove("active");
+
+        }
+
+
+        // PATIENT / CAREGIVER SELECTION
+
+        function selectRole(selectedRadio) {
+
+            document.querySelectorAll(".role-card").forEach(card => {
+                card.classList.remove("selected");
+            });
+
+            selectedRadio.closest(".role-card").classList.add("selected");
+
+        }
+
+
+        // SIGNUP FORM SUBMISSION
+
+        signupForm.addEventListener("submit", async function(event) {
+
+            event.preventDefault();
+
+            const signupData = {
+
+                fullName: document.getElementById("fullname").value.trim(),
+
+                age: Number(document.getElementById("age").value),
+
+                email: document.getElementById("email").value.trim(),
+
+                mobile: document.getElementById("mobile").value.trim() || null,
+
+                password: document.getElementById("password").value,
+
+                role: document.querySelector('input[name="role"]:checked').value.toUpperCase(),
+
+                preferredLanguage: document.getElementById("language").value
+
+            };
+
+
+            try {
+
+                const response = await fetch("http://localhost:8080/api/auth/register", {
+
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+
+                    body: JSON.stringify(signupData)
+
+                });
+
+
+                const message = await response.text();
+
+
+                if (!response.ok) {
+                    throw new Error(message || "Registration failed");
+                }
+
+
+                alert(message || "Registration successful!");
+
+                signupForm.reset();
+
+                showLogin();
+
+
+            } catch (error) {
+
+                alert("Registration failed: " + error.message);
+
+                console.error("Signup Error:", error);
+
+            }
+
+        });
+
+
+        // LOGIN FORM SUBMISSION
+
+        loginForm.addEventListener("submit", async function(event) {
+
+            event.preventDefault();
+
+
+            const loginData = {
+
+                email: document.getElementById("loginEmail").value.trim(),
+
+                password: document.getElementById("loginPassword").value
+
+            };
+
+
+            try {
+
+                const response = await fetch("http://localhost:8080/api/auth/login", {
+
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+
+                    body: JSON.stringify(loginData)
+
+                });
+
+
+                // READ RESPONSE AS TEXT FIRST
+
+                const responseText = await response.text();
+
+                console.log("Login API Status:", response.status);
+
+                console.log("Login API Response:", responseText);
+
+
+                // SAFELY PARSE RESPONSE
+
+                let result = {};
+
+                if (responseText.trim()) {
+
+                    try {
+
+                        result = JSON.parse(responseText);
+
+                    } catch (parseError) {
+
+                        throw new Error("Backend returned an invalid response. Check browser console.");
+
+                    }
+
+                }
+
+
+                if (!response.ok) {
+
+                    throw new Error(
+                        result.message || responseText || "Login failed"
+                    );
+
+                }
+
+
+                if (!result.userId || !result.fullName) {
+
+                    throw new Error("Login response is missing user details.");
+
+                }
+
+
+                // SUCCESSFUL LOGIN
+
+                alert("Welcome, " + result.fullName + "!");
+
+
+                // STORE BASIC USER DETAILS
+
+                sessionStorage.setItem("userId", result.userId);
+
+                sessionStorage.setItem("fullName", result.fullName);
+
+                sessionStorage.setItem("email", result.email);
+
+                sessionStorage.setItem("role", result.role);
+
+
+                // REDIRECT TO DASHBOARD
+
+                window.location.href = "dashboard.html";
+
+
+            } catch (error) {
+
+                alert("Login failed: " + error.message);
+
+                console.error("Login Error:", error);
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

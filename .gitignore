@@ -1,0 +1,26 @@
+# Java / Gradle build files
+Backend/build/
+Backend/.gradle/
+Backend/out/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Uploaded medical reports and files
+Backend/carenest-uploads/
+
+# Logs
+*.log
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+application-local.yaml
+application-local.yml
+application-local.properties
+Backend/src/main/resources/application.yaml
